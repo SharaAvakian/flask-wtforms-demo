@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}{% endblock %}</title>
+    {{ bootstrap.load_css() }}
+
+    <!-- Define the block here so child templates can use it -->
+    {% block styling %}{% endblock %}
+</head>
+
+{% block styles %}
+<!-- Adding Bootstrap-Flask styling here -->
+{{ bootstrap.load_css() }} {% endblock %}
+<body>
+{% block content %}{% endblock %}
+</body>
+</html>
